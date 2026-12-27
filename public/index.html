@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ConnectSpace | Social Media</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><h1>ConnectSpace</h1><span>Share • Connect • Discover</span></header><main>
+<p id="message" role="status"></p>
+<section class="panel" id="authPanel"><h2>Join the community</h2><form id="authForm"><div id="nameWrap"><label>Name</label><input id="name" placeholder="Your name"></div><label>Email</label><input id="email" type="email" required placeholder="you@example.com"><label>Password (minimum 6 characters)</label><input id="password" type="password" minlength="6" required><label>Choose action</label><select id="mode"><option value="register">Create account</option><option value="login">Login</option></select><button>Continue</button></form></section>
+<section id="appPanel" class="hidden"><div class="panel row"><h2 id="welcome">Welcome</h2><button id="logout" class="secondary">Logout</button></div>
+<div class="grid">
+<div><section class="panel"><h2>Your profile</h2><form id="profileForm"><label>Display name</label><input id="profileName" required><label>Bio</label><textarea id="profileBio" rows="3" maxlength="180" placeholder="Tell people a little about yourself"></textarea><button>Save profile</button></form></section>
+<section class="panel"><h2>People to follow</h2><div id="people"></div></section></div>
+<div><section class="panel"><h2>Create a post</h2><form id="postForm"><textarea id="postText" rows="4" maxlength="1000" required placeholder="What's happening?"></textarea><button>Publish post</button></form></section><section class="panel"><h2>Community feed</h2><div id="feed" class="feed"></div></section></div>
+</div></section></main><script src="app.js"></script></body></html>
